@@ -1,0 +1,185 @@
+{
+  "foods": [
+    {
+      "id": "1",
+      "name": "Home Made Pizza",
+      "price": 190,
+      "rating": 4.7,
+      "time": "50-79 min",
+      "category": "Pizza",
+      "image": "/pizza2.jpg"
+    },
+    {
+      "id": "2",
+      "name": "Tandoori Chicken",
+      "price": 184,
+      "rating": 4.5,
+      "time": "40-60 min",
+      "category": "Chicken",
+      "image": "/TandooriChicken.jpg"
+    },
+    {
+      "id": "3",
+      "name": "Chilli Chicken",
+      "price": 116,
+      "rating": 4.2,
+      "time": "30-50 min",
+      "category": "Chicken",
+      "image": "/ChilliChicken.jpg"
+    },
+    {
+      "id": "4",
+      "name": "Cheese Pizza",
+      "price": 220,
+      "rating": 4.8,
+      "time": "25-40 min",
+      "category": "Pizza",
+      "image": "/pizza1.jpg"
+    },
+    {
+      "id": "5",
+      "name": "Veg Burger",
+      "price": 120,
+      "rating": 4.1,
+      "time": "20-35 min",
+      "category": "Burger",
+      "image": "/vegburger.jpg"
+    },
+    {
+      "id": "6",
+      "name": "Chicken Burger",
+      "price": 150,
+      "rating": 4.4,
+      "time": "25-40 min",
+      "category": "Burger",
+      "image": "/chickenburger.jpg"
+    },
+    {
+      "id": "7",
+      "name": "Chicken Biryani",
+      "price": 250,
+      "rating": 4.9,
+      "time": "40-70 min",
+      "category": "Biryani",
+      "image": "/chickenbiryani.jpg"
+    },
+    {
+      "id": "8",
+      "name": "Paneer Roll",
+      "price": 110,
+      "rating": 4,
+      "time": "20-30 min",
+      "category": "Roll",
+      "image": "/paneerrole.jpg"
+    },
+    {
+      "id": "9",
+      "name": "Veg Momos",
+      "price": 90,
+      "rating": 4.3,
+      "time": "15-25 min",
+      "category": "Momos",
+      "image": "/vegmomos.jpg"
+    },
+    {
+      "id": "10",
+      "name": "Chicken Momos",
+      "price": 120,
+      "rating": 4.6,
+      "time": "15-30 min",
+      "category": "Momos",
+      "image": "/chickenmomo.jpg"
+    },
+    {
+      "id": "11",
+      "name": "Masala Dosa",
+      "price": 100,
+      "rating": 4.4,
+      "time": "20-35 min",
+      "category": "South Indian",
+      "image": "/masala dosa.jpg"
+    },
+    {
+      "id": "12",
+      "name": "Idli Sambhar",
+      "price": 80,
+      "rating": 4.2,
+      "time": "15-25 min",
+      "category": "South Indian",
+      "image": "/idlisambhar.jpg"
+    },
+    {
+      "id": "13",
+      "name": "Paneer Butter Masala",
+      "price": 210,
+      "rating": 4.8,
+      "time": "35-55 min",
+      "category": "North Indian",
+      "image": "/paneer buttermasala.jpg"
+    },
+    {
+      "id": "14",
+      "name": "Dal Makhani",
+      "price": 180,
+      "rating": 4.6,
+      "time": "30-50 min",
+      "category": "North Indian",
+      "image": "/dalmakhani.jpg"
+    },
+    {
+      "id": "15",
+      "name": "French Fries",
+      "price": 99,
+      "rating": 4.3,
+      "time": "15-20 min",
+      "category": "Snacks",
+      "image": "/frenchfries.jpg"
+    },
+    {
+      "id": "16",
+      "name": "Cold Coffee",
+      "price": 130,
+      "rating": 4.7,
+      "time": "10-15 min",
+      "category": "Beverages",
+      "image": "/coldcofee.jpg"
+    },
+    {
+      "id": "17",
+      "name": "Chocolate Shake",
+      "price": 140,
+      "rating": 4.8,
+      "time": "10-20 min",
+      "category": "Beverages",
+      "image": "/chocolateshake.jpg"
+    },
+    {
+      "id": "18",
+      "name": "Pasta Alfredo",
+      "price": 220,
+      "rating": 4.5,
+      "time": "30-45 min",
+      "category": "Pasta",
+      "image": "/pastaalfredo.jpg"
+    },
+    {
+      "id": "19",
+      "name": "White Sauce Pasta",
+      "price": 210,
+      "rating": 4.4,
+      "time": "30-40 min",
+      "category": "Pasta",
+      "image": "/whitesaucepasta.jpg"
+    },
+    {
+      "id": "20",
+      "name": "Brownie Ice Cream",
+      "price": 160,
+      "rating": 4.9,
+      "time": "10-15 min",
+      "category": "Dessert",
+      "image": "/brownie.jpg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
